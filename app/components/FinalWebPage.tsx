@@ -69,46 +69,46 @@ export default function FinalWebPage() {
                   </div>
 
                   {/* Executive Roundtable Text */}
-                  <p className="absolute top-[31.7%] left-[clamp(90px,19.2%,276px)] right-[5%] text-[clamp(8px,1.67vw,24px)] font-[700] [font-family:var(--font-satoshi)] text-[#00FFFF] leading-tight z-20">
-                      An Executive Roundtable · Lunch
-                  </p>
+          <p className="absolute top-[31.7%] left-[clamp(105px,19.2%,276px)] right-[15%] text-[clamp(11px,1.67vw,24px)] font-[700] [font-family:var(--font-satoshi)] text-[#00FFFF] leading-[1.1]">
+            An Executive Roundtable · Lunch
+          </p>
 
-                  {/* Main Heading */}
-                  <h1 className="absolute top-[43%] left-[7.1%] right-[5%] pr-2 text-[clamp(14px,3.2vw,46px)] [font-family:var(--font-satoshi)] text-[#F5AB40] shadow-[0px_2px_4px_rgba(0,0,0,0.25)] leading-[1.15] z-20">
-                      <span className="font-[900] block">
-                          The Skills That Matter Next:
-                      </span>
-                      <span className="font-[500] block">
-                          Preparing Your Workforce
-                      </span>
-                      <span className="font-[500] block">
-                          & Leaders for the AI Era
-                      </span>
-                  </h1>
+          {/* Main Heading */}
+          <h1 className="absolute top-[clamp(70px,40.5%,281px)] left-[7.1%] right-[5%] pr-2 text-[clamp(13px,3.2vw,46px)] [font-family:var(--font-satoshi)] text-[#F5AB40] shadow-[0px_4px_4px_rgba(0,0,0,0.25)] leading-[1.1]">
+            <span className="font-[900] block">
+              The Skills That Matter Next:
+            </span>
+            <span className="font-[500] block">
+              Preparing Your Workforce
+            </span>
+            <span className="font-[500] block">
+              & Leaders for the AI Era
+            </span>
+          </h1>
 
-                  {/* Date Group */}
-                  <div className="absolute top-[73.7%] left-[7.1%] right-[5%] flex items-center gap-[clamp(4px,1.74vw,25px)] z-20">
-                      <img
-                          src="/images/Vector.svg"
-                          alt="Date Icon"
-                          className="w-[clamp(10px,1.67vw,24px)] h-auto flex-shrink-0"
-                      />
-                      <span className="text-[clamp(10px,2.08vw,30px)] font-[900] [font-family:var(--font-satoshi)] text-white leading-[1.2]">
-                          February 20, 2026
-                      </span>
-                  </div>
+          {/* Date Group */}
+          <div className="absolute top-[clamp(115px,73.7%,511px)] left-[7.1%] right-[5%] flex items-center gap-[clamp(6px,1.74vw,25px)] flex-wrap">
+            <img
+              src="/images/Vector.svg"
+              alt="Date Icon"
+              className="w-[clamp(11px,1.67vw,24px)] h-auto flex-shrink-0"
+            />
+            <span className="text-[clamp(11px,2.08vw,30px)] font-[900] [font-family:var(--font-satoshi)] text-white leading-[1.2]">
+              February 20, 2026
+            </span>
+          </div>
 
-                  {/* Location Group */}
-                  <div className="absolute top-[82%] left-[7.1%] right-[5%] flex items-center gap-[clamp(4px,1.74vw,25px)] z-20">
-                      <img
-                          src="/images/Vector (1).svg"
-                          alt="Location Icon"
-                          className="w-[clamp(10px,1.67vw,24px)] h-auto flex-shrink-0"
-                      />
-                      <span className="text-[clamp(9px,2.08vw,30px)] font-[900] [font-family:var(--font-satoshi)] text-white leading-[1.2]">
-                          Chamberlain's Steak & Fish House, Dallas
-                      </span>
-                  </div>
+          {/* Location Group */}
+          <div className="absolute top-[clamp(130px,82%,568px)] left-[7.1%] right-[5%] flex items-center gap-[clamp(6px,1.74vw,25px)] flex-wrap">
+            <img
+              src="/images/Vector (1).svg"
+              alt="Location Icon"
+              className="w-[clamp(11px,1.67vw,24px)] h-auto flex-shrink-0"
+            />
+            <span className="text-[clamp(11px,2.08vw,30px)] font-[900] [font-family:var(--font-satoshi)] text-white leading-[1.2]">
+              Chamberlain's Steak & Fish House, Dallas
+            </span>
+          </div>
               </div>
           </section>
 
